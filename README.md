@@ -353,4 +353,38 @@ python main.py --source video.mp4 --output results.avi
 
 ---
 
+## Overfitting Prevention
+
+### Required Tests
+- Similarity threshold validation across different identities
+- False Accept/Reject Rate balance tests
+- Cross-person embedding distance verification
+- Lighting/angle robustness tests
+
+### Key Checks
+```python
+# Similarity threshold optimization
+def find_optimal_threshold(embeddings, labels, thresholds=np.arange(0.3, 0.9, 0.05)):
+    best_acc, best_thresh = 0, 0.5
+    for thresh in thresholds:
+        preds = (similarities > thresh).astype(int)
+        acc = accuracy_score(labels, preds)
+        if acc > best_acc:
+            best_acc, best_thresh = acc, thresh
+    return best_thresh
+
+# FAR/FRR balance test
+far = false_accepts / total_imposter_pairs
+frr = false_rejects / total_genuine_pairs
+assert far < 0.01, f"False Accept Rate too high: {far:.3f}"
+assert frr < 0.05, f"False Reject Rate too high: {frr:.3f}"
+```
+
+### Face Recognition Overfitting Risks
+- Threshold tuned to training identities may fail on new people
+- Model may memorize lighting/angle instead of identity
+- Test on completely held-out identities (not just images)
+
+---
+
 ## Status: NOT STARTED
