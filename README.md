@@ -107,7 +107,7 @@ Identity Output
 |-- database/                      # Face database storage
 |-- results/                       # Evaluation results
 |-- main.py                        # LFW evaluation script
-|-- verify_system.py               # Synthetic verification
+|-- verify_system.py               # Component validation (19 tests)
 |-- requirements.txt
 +-- README.md
 ```

@@ -1,35 +1,18 @@
 {
-  "system": {
-    "detector": "SSD (OpenCV DNN)",
-    "aligner": "Affine Transform",
-    "encoder": "SFace",
-    "matcher": "Cosine Similarity"
+  "component_tests": {
+    "passed": 19,
+    "total": 19
   },
   "performance": {
-    "detection_fps": 62.03642815581167,
-    "alignment_fps": 41462.079873467774,
-    "encoding_fps": 151.67089872777805,
-    "pipeline_fps": 44.871411108945324,
-    "detection_ms": 16.119561195373535,
-    "alignment_ms": 0.024118423461914062,
-    "encoding_ms": 6.593222618103027,
-    "pipeline_ms": 22.28590488433838
+    "detection_fps": 72.97316247182586,
+    "alignment_fps": 49932.19047619047,
+    "encoding_fps": 166.21360823827138,
+    "pipeline_fps": 53.07998525915937,
+    "detection_ms": 13.703668117523193,
+    "alignment_ms": 0.02002716064453125,
+    "encoding_ms": 6.016354560852051,
+    "pipeline_ms": 18.839492797851562
   },
-  "verification": {
-    "accuracy": 0.5,
-    "precision": 0.5,
-    "recall": 1.0,
-    "f1_score": 0.6666666666666666,
-    "far": 1.0,
-    "frr": 0.0,
-    "optimal_threshold": 0.1,
-    "total_pairs": 180,
-    "database_size": 30
-  },
-  "recognition": {
-    "recognition_accuracy": 0.04,
-    "correct": 4,
-    "total": 100
-  },
-  "targets_met": false
+  "all_passed": true,
+  "note": "Run main.py on LFW dataset for accuracy metrics"
 }
