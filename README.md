@@ -90,25 +90,29 @@ Identity Output
 ## Project Structure
 
 ```
-10_face_recognition/
+face_recognition/
 |-- tests/
+|   |-- __init__.py
 |   |-- test_face_detection.py     # 27 tests
 |   |-- test_face_alignment.py     # 25 tests
 |   |-- test_face_encoding.py      # 26 tests
 |   |-- test_matching.py           # 35 tests
 |   +-- test_video_processing.py   # 40 tests
 |-- src/
+|   |-- __init__.py
 |   |-- face_detector.py           # SSD face detection
 |   |-- face_aligner.py            # Face alignment
 |   |-- face_encoder.py            # SFace embeddings
 |   |-- face_matcher.py            # Identity matching
 |   +-- video_processor.py         # Video processing
-|-- models/                        # Auto-downloaded models
-|-- database/                      # Face database storage
-|-- results/                       # Evaluation results
+|-- models/                        # Auto-downloaded models (gitignored)
+|-- database/                      # Face database storage (gitignored)
+|-- results/                       # Evaluation results (gitignored)
 |-- main.py                        # LFW evaluation script
-|-- verify_system.py               # Component validation (19 tests)
+|-- verify_system.py               # Component validation
 |-- requirements.txt
+|-- .gitignore
+|-- LICENSE
 +-- README.md
 ```
 

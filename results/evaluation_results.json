@@ -1,9 +1,0 @@
-{
-  "system": {
-    "detector": "SSD (OpenCV DNN)",
-    "aligner": "Affine Transform",
-    "encoder": "SFace",
-    "matcher": "Cosine Similarity",
-    "use_gpu": false
-  }
-}
